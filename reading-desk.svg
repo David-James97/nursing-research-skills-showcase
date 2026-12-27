@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="470" viewBox="0 0 1120 470">
+<title>Card collection at two reading desks</title>
+<desc>Fictional teaching example. Differences are desk A minus desk B, in percentage points. No test compares sessions.</desc>
+<rect width="1120" height="470" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="36" y="37" text-anchor="start" fill="#006F72" font-size="14" font-weight="700">READING DESK     /     FICTIONAL EXERCISE</text>
+<text x="36" y="80" text-anchor="start" fill="#132F42" font-size="32" font-weight="700">Visitors who took a reading card</text>
+<text x="36" y="111" text-anchor="start" fill="#3E5467" font-size="18" font-weight="400">Within-session proportions at desks A and B, with their signed difference (A − B).</text>
+<rect x="30" y="174" width="1060" height="58" rx="4" fill="#EAF5F4"/>
+<text x="40" y="156" text-anchor="start" fill="#3E5467" font-size="16" font-weight="700">Session</text>
+<text x="238" y="156" text-anchor="middle" fill="#3E5467" font-size="16" font-weight="700">A, n/N</text>
+<text x="352" y="156" text-anchor="middle" fill="#3E5467" font-size="16" font-weight="700">B, n/N</text>
+<text x="633" y="156" text-anchor="middle" fill="#3E5467" font-size="16" font-weight="700">Difference, percentage points</text>
+<text x="1074" y="156" text-anchor="end" fill="#3E5467" font-size="16" font-weight="700">Estimate (95% CI)</text>
+<line x1="447.0" x2="447.0" y1="174" y2="356" stroke="#CFDADE" stroke-width="1"/>
+<text x="447.0" y="379" text-anchor="middle" fill="#3E5467" font-size="15" font-weight="400">−30</text>
+<line x1="509.0" x2="509.0" y1="174" y2="356" stroke="#CFDADE" stroke-width="1"/>
+<text x="509.0" y="379" text-anchor="middle" fill="#3E5467" font-size="15" font-weight="400">−20</text>
+<line x1="571.0" x2="571.0" y1="174" y2="356" stroke="#CFDADE" stroke-width="1"/>
+<text x="571.0" y="379" text-anchor="middle" fill="#3E5467" font-size="15" font-weight="400">−10</text>
+<line x1="633.0" x2="633.0" y1="174" y2="356" stroke="#627B86" stroke-dasharray="5 4" stroke-width="1.6"/>
+<text x="633.0" y="379" text-anchor="middle" fill="#3E5467" font-size="15" font-weight="400">0</text>
+<line x1="695.0" x2="695.0" y1="174" y2="356" stroke="#CFDADE" stroke-width="1"/>
+<text x="695.0" y="379" text-anchor="middle" fill="#3E5467" font-size="15" font-weight="400">10</text>
+<line x1="757.0" x2="757.0" y1="174" y2="356" stroke="#CFDADE" stroke-width="1"/>
+<text x="757.0" y="379" text-anchor="middle" fill="#3E5467" font-size="15" font-weight="400">20</text>
+<line x1="819.0" x2="819.0" y1="174" y2="356" stroke="#CFDADE" stroke-width="1"/>
+<text x="819.0" y="379" text-anchor="middle" fill="#3E5467" font-size="15" font-weight="400">30</text>
+<text x="40" y="209" text-anchor="start" fill="#132F42" font-size="18" font-weight="700">Overall</text>
+<text x="238" y="209" text-anchor="middle" fill="#132F42" font-size="18" font-weight="700">51/200</text>
+<text x="352" y="209" text-anchor="middle" fill="#132F42" font-size="18" font-weight="700">54/200</text>
+<text x="1074" y="209" text-anchor="end" fill="#132F42" font-size="18" font-weight="700">−1.5 (−10.1, 7.1)</text>
+<path d="M570.24 203 H677.16 M570.24 197 v12 M677.16 197 v12" fill="none" stroke="#006F72" stroke-width="2.6"/>
+<circle cx="623.70" cy="203" r="6.7" fill="#006F72"/>
+<text x="40" y="270" text-anchor="start" fill="#132F42" font-size="18" font-weight="400">Early session</text>
+<text x="238" y="270" text-anchor="middle" fill="#132F42" font-size="18" font-weight="400">36/100</text>
+<text x="352" y="270" text-anchor="middle" fill="#132F42" font-size="18" font-weight="400">24/100</text>
+<text x="1074" y="270" text-anchor="end" fill="#132F42" font-size="18" font-weight="400">12.0 (−0.6, 24.6)</text>
+<path d="M629.32 264 H785.48 M629.32 258 v12 M785.48 258 v12" fill="none" stroke="#132F42" stroke-width="2.6"/>
+<circle cx="707.40" cy="264" r="6.7" fill="#132F42"/>
+<text x="40" y="331" text-anchor="start" fill="#132F42" font-size="18" font-weight="400">Late session</text>
+<text x="238" y="331" text-anchor="middle" fill="#132F42" font-size="18" font-weight="400">15/100</text>
+<text x="352" y="331" text-anchor="middle" fill="#132F42" font-size="18" font-weight="400">30/100</text>
+<text x="1074" y="331" text-anchor="end" fill="#132F42" font-size="18" font-weight="400">−15.0 (−26.4, −3.6)</text>
+<path d="M469.40 325 H610.60 M469.40 319 v12 M610.60 319 v12" fill="none" stroke="#132F42" stroke-width="2.6"/>
+<circle cx="540.00" cy="325" r="6.7" fill="#132F42"/>
+<line x1="32" y1="397" x2="1088" y2="397" stroke="#ADC4C8"/>
+<text x="36" y="424" text-anchor="start" fill="#3E5467" font-size="16" font-weight="400">Each visitor appears in one session. The overall row pools both sessions.</text>
+<text x="36" y="448" text-anchor="start" fill="#3E5467" font-size="16" font-weight="400">Intervals use a normal approximation. Session differences were not tested against each other.</text>
+</g></svg>

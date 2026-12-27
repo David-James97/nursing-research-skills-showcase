@@ -1,43 +1,47 @@
-# Nursing Research Buddy · 护研搭子
+# 护研搭子 · Nursing Research Buddy
 
-**18 open-source AI skills for nursing students and researchers** · v0.7.0 · MIT
+**24 项护理与健康科研 AI 技能** · v1.0.0 正式版 · [English](README_EN.md)
 
-[Browse 18 skills](SKILLS.md) · [Read a worked example](EXAMPLE.md) · [Inspect the R code](repeated_measures_synthetic_demo.R) · [Get the full source](nursing-research-skills-v0.7.0.zip)
+[下载完整 ZIP](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.0.0/nursing-research-skills-v1.0.0.zip)　[SHA-256 校验文件](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.0.0/nursing-research-skills-v1.0.0.zip.sha256)　[正式发布页](https://github.com/David-James97/nursing-research-skills-showcase/releases/tag/v1.0.0)　[安装与升级](INSTALL.md)
 
-How do you turn a nursing research question into an analysis that someone else can check? This toolkit gives an AI assistant the instructions, templates and scripts to help a researcher trace a claim back to its source, check the data and report what the analysis actually found.
+[使用指南](docs/README.md) · [示例目录](examples/README.md) · [下载与校验](releases/README.md) · [版本记录](CHANGELOG.md)
 
-护研搭子为护理研究生和研究人员提供 18 项可独立使用的 AI 技能。你可以从一篇论文、一份研究设计或一张结果表开始，逐步核对依据、分析过程与写作表述。
+[选择技能与试用提示词](SKILLS.md) · [阅读桌练习](READING-DESK.md) · [重复测量示例](EXAMPLE.md) · [验证范围](VALIDATION.md) · [隐私](PRIVACY.md) · [许可](LICENSE)
 
-## A question from the classroom / 一个课堂问题
+> **个人非商业使用**　新增受限内容仅供个人学习、研究及学术写作。可以投稿、发表自己的学术成果，欢迎分享官方链接。未经另行书面许可，禁止修改、二次发布、原样搬运、免费转发副本、改名上架、集成产品或盈利。历史 MIT 内容和第三方权利按原许可保留。[许可适用范围](LICENSE_SCOPE.md)
 
-**A follow-up dataset has 134 observed scores. How many people took part?**
+## 先试一道题
 
-In this synthetic exercise, 80 people completed week 4 and 54 returned at week 8. Counting the rows as participants would overstate the sample. The [R example](repeated_measures_synthetic_demo.R) shows how to check the counts and estimate the adjusted difference between groups at week 8.
+> `$nursing-writing-judgment` 阅读桌 A、B 各接待了 200 位不同的来访者，分别有 51 人与 54 人取卡。我能写两桌“同样有效”吗？保留已知发现，说明还不能作出的判断。
 
-**134 条随访记录对应多少人？** 在这个合成案例中，80 人完成第 4 周测量，54 人完成第 8 周测量。模型使用 134 条记录，研究对象仍为 80 人。[案例与参考结果](EXAMPLE.md)还解释了为什么组别与时间的交互系数不能直接当作第 8 周组间差。
+在这组虚构记录里，A 桌的取卡比例比 B 桌低 1.5 个百分点。这个差值不能证明两桌等效，取了卡也不代表读过卡。分场次再看，两次比较的方向还相反。[查看计数、区间图、结果核对与写作练习](READING-DESK.md)
 
-| Step / 步骤 | What to check / 核对内容 |
-| --- | --- |
-| Design / 研究设计 | Specify the week-8 comparison before fitting the model. 预先明确比较时点与方向。 |
-| Data / 数据 | Count participants, visits and missing outcomes separately. 区分人数、访次和缺失结局。 |
-| Analysis / 统计 | Fit two covariance structures and compare estimates. 对照两种协方差结构下的估计。 |
-| Writing / 写作 | Report uncertainty and missing-data assumptions. 保留区间估计与缺失机制假设。 |
+![虚构教学案例中两处阅读桌的取卡比例差与近似区间](reading-desk.svg)
 
-## Try it / 复现示例
+## 找到当前任务的入口
 
-1. Download the [original ZIP](nursing-research-skills-v0.7.0.zip) and [SHA-256 checksum](nursing-research-skills-v0.7.0.sha256). Extract the archive and open the folder containing `skills/` and `examples/`. 下载并校验原始发布包，解压后进入项目根目录。
-2. With R and `nlme` available, run the command below. Use a fresh output directory outside any Git working tree. 需要 R 和 `nlme`，输出目录须为 Git 工作树外尚不存在的新目录。
+|要完成的工作|可从这里开始|
+|---|---|
+|确定主版本，安排多轮交接|[项目总控](SKILLS.md#nursing-project-control) · [研究记录](SKILLS.md#nursing-research-log)|
+|判断问题是否值得做，检查设计和测量|[选题评价](SKILLS.md#nursing-topic-evaluation) · [研究设计](SKILLS.md#nursing-research-design) · [量表与问卷](SKILLS.md#nursing-questionnaire)|
+|查证一句话并核对文献|[证据核查](SKILLS.md#nursing-evidence-check) · [引文核查](SKILLS.md#nursing-reference-check)|
+|从原始定义到分析和全文核对|[数据治理](SKILLS.md#nursing-data-stewardship) · [统计分析](SKILLS.md#nursing-statistics) · [结果复核](SKILLS.md#nursing-result-audit)|
+|改好一段文字，校准结论与护理意义|[导师式科研写作](SKILLS.md#nursing-writing-judgment) · [稿件写作](SKILLS.md#nursing-manuscript-writing) · [学术润色](SKILLS.md#nursing-academic-polishing)|
+|交付图源和稿内成图|[科研配图](SKILLS.md#nursing-scientific-figure) · [机制图](SKILLS.md#nursing-mechanism-figure)|
+|审稿、修回与改投|[模拟审稿](SKILLS.md#nursing-peer-review) · [审稿回复](SKILLS.md#nursing-review-response) · [期刊与投稿](SKILLS.md#nursing-journal-submission)|
 
-```sh
-Rscript --vanilla skills/nursing-statistics/scripts/repeated_measures_synthetic_demo.R --out ../repeated-demo-1707 --seed 1707
-```
+[全部 24 项技能](SKILLS.md)保留 18 个原调用名。六个新增入口分别处理项目总控、选题评价、量表与问卷、数据与结果独立复核、导师式科研写作及期刊选择与投稿。写作训练使用通用方法和虚构练习。请勿在公开反馈中发送稿件、批注、可识别资料或真实研究数据。
 
-3. Compare `sample-flow.csv` and `primary-comparison.csv` with the [reference results](EXAMPLE.md). The script generates fictional data. Use the [release checks](VALIDATION.md) to see which tests ran and what remains uncertain. 示例仅使用虚构数据，运行记录和测试范围见[版本核验](VALIDATION.md)。
+## 下载与核验
 
-## Source and license / 来源与许可
+1. 下载 `nursing-research-skills-v1.0.0.zip` 和同名的 `.zip.sha256` 校验文件。GitHub 自动生成的 Source code 是展示仓库快照。
+2. 按[安装说明](INSTALL.md)核对 SHA-256，在新位置解压。打开 `nursing-research-skills`，可单独安装 `skills` 下任一完整技能目录。原有同名目录先备份。
+3. 用虚构练习核对实际行为。需要 R 示例时，可看[两次随访的教学案例](EXAMPLE.md)与[重复测量代码](repeated_measures_synthetic_demo.R)。脚本、图形和行为测试的范围见[验证说明](VALIDATION.md)。
 
-This is a public showcase of the existing **November 4, 2026** release of `GuoZheng-de-BaBa/nursing-research-skills`. The archive preserves the original 384 files, including both guides, the 18 skill folders, examples, tests, third-party notices and publication manifest. The pages here provide reading copies of selected material. Repository history and community activity belong to the original project.
+**SHA-256** · `9ca31e5de3257827fdda6d25b29c5d9ee63c451944e1f4f9e3c862ee84977aaf`
 
-本仓库展示 2026 年 11 月 4 日发布的既有项目 v0.7.0。完整压缩包保留原始内容与署名，网页提供部分材料的阅读版。请以本页的发布包为准，包内旧仓库链接可能无法访问。
+[仓库内同版 ZIP](nursing-research-skills-v1.0.0.zip) · [同版校验文件](nursing-research-skills-v1.0.0.zip.sha256) · [第三方声明](THIRD_PARTY_NOTICES.md) · [反馈须知](CONTRIBUTING.md)
 
-Original work is available under the [MIT License](LICENSE). See `THIRD_PARTY_NOTICES.md` and `licenses/` in the archive for third-party material. 项目用于科研与教学，请勿将患者或未公开研究资料上传到公共仓库。
+历史归档保留 [v0.7.0 ZIP](nursing-research-skills-v0.7.0.zip) 和[原校验文件](nursing-research-skills-v0.7.0.sha256)。该版的 MIT 授权继续适用。新版各部分的权利见[许可全文](LICENSE)。
+
+**English** · [Get the complete package](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.0.0/nursing-research-skills-v1.0.0.zip) or [browse the English guide](README_EN.md). New restricted material is for personal, non-commercial use. No modification, redistribution or commercialization without separate written permission. Prior MIT and third-party rights remain intact.

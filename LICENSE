@@ -1,3 +1,45 @@
+护研搭子个人非商业使用许可协议 1.0
+Nursing Research Buddy Personal Non-Commercial License 1.0
+
+适用版本 1.0.0 · Applicable to version 1.0.0
+Copyright © 2026 Nursing Research Buddy contributors, to the extent of their rights.
+新增受限内容仅供个人非商业使用。未经另行书面许可，禁止修改或二次发布，包括免费原样转发。历史 MIT 内容及第三方权利按原许可保留。
+
+一、适用范围
+本条款适用于护研搭子权利人有权许可且在本版新创作的文字、示例、模板、程序及对旧作新增的原创表达。原已按 MIT 许可的部分继续保留原许可及版权声明。第三方内容、依赖和外部文献适用各自条款。本条款不撤销已授予的权利，不限制法律规定不得排除的使用，也不主张独占通用方法、研究思想或事实。
+
+二、允许的使用
+权利人授予个人一项非独占、不可转让、不可再许可的个人非商业使用许可。可在个人控制的环境内下载、安装、运行并为恢复目的备份原版技能，用于本人学习、非商业科研和学术写作。可在工作副本填写模板、设置正常运行参数，编辑自己的输入与输出，撰写、提交和发表本人论文及学位成果。可分享项目官方链接。个人按使用说明在本人控制的兼容宿主内安装、选择和调用原版技能属于正常使用。不得借此向他人提供技能副本或搭建对外服务。运行所必需的技术性复制不构成另行授权的分发。
+
+三、未经权利人事先书面许可不得进行的行为
+1. 修改、翻译、改编、拆分改写、移除署名或许可，或基于受限内容制作衍生版本。正常使用模板和处理自己的研究成果按第二条执行。
+2. 复制分发、镜像、重新打包、转售、出租、转授权或以其他方式向他人提供受限内容的全部或实质性部分。即使原样照搬、免费提供或注明作者，也不得作为自己或他人的产品、课程材料、资源包或服务重新发布。
+3. 将受限内容集成至其他产品、软件、平台、智能体、技能合集、付费工具、商业培训、收费社群或代写服务。禁止以销售、订阅、广告引流、捆绑、收取服务费等方式从受限内容直接或间接获利。
+4. 冒充原作者或声称获得原作者、机构或专业团体的背书。机构部署、团队共享、代分发或其他超出个人许可的用途需要另行书面授权。
+
+四、保留权利
+本许可不限制原许可已授予的权利、法定例外和适用平台服务条款已授予的站内权利，包括 GitHub 规则允许的查看及站内复刻。平台权限不当然授权独立产品化。用户对自己的研究输入与成果依法享有相应权利。将技能本身附入研究成果或以成果名义重新分发，仍受相应许可约束。请求授权可通过项目官方维护者渠道提出，请勿在公开渠道上传私人材料。
+
+五、责任与终止
+使用者负责核实事实、学术诚信、授权、隐私、伦理和期刊规定。在法律允许范围内，受限内容按现状提供，不保证临床适用性、正确性、录用或任何特定结果。违反本条款时，本协议授予该使用者的许可终止，应停止超出许可的使用。本条不改变其他独立许可的效力。中英文理解有差异时，在法律允许范围内以中文文本为准。
+
+English terms
+
+1. Scope. These terms apply only to newly authored text, examples, templates, software and new original expression in this version that the rights holders can license. Previously MIT-licensed material retains its permission and notices. External materials and dependencies retain their own terms. Nothing here restricts mandatory legal exceptions, prior grants, general research methods, ideas or facts.
+
+2. Permission. An individual may download, install, run and back up an unmodified copy in a personally controlled environment for personal, non-commercial study, research and academic writing. This permission is non-exclusive, non-transferable and non-sublicensable. It includes necessary technical copies, completing working copies of templates, normal parameter settings and editing one's own inputs and outputs. Users may submit and publish their own academic work, including theses and journal articles, and share the official project link. Personally installing, selecting and invoking an unmodified skill as documented within a compatible host under your control is ordinary permitted use. This does not authorize providing the skills to others or operating a service for others.
+
+3. Restrictions. Prior written permission from the rights holders is required to modify, translate, adapt, remove notices from, or produce derivative versions of the restricted content. The ordinary uses in section 2 remain permitted. Do not redistribute, mirror, repackage, rent, resell, sublicense or provide all or substantial parts of that content to others. This applies even to unchanged, free or attributed copies. Do not present them as your own or another party's product. No integration into products, tools, platforms, agents, skill collections, courses, paid communities or writing services. No direct or indirect commercial exploitation, including paid access, subscriptions, sales, marketing funnels, bundles or service fees. Do not claim authorship or endorsement. Institutional deployment, team distribution and other uses beyond this personal grant require separate written permission.
+
+4. Reserved rights. Prior licenses, mandatory exceptions and rights already granted under applicable hosting terms, including permitted viewing and forking within GitHub, are unaffected. Platform access alone does not authorize separate product distribution. Users retain the rights they lawfully hold in their research inputs and outputs. Bundling the skills with those outputs remains subject to the applicable licenses. Contact the project maintainer for permissions without posting private materials.
+
+5. Responsibility and termination. Users are responsible for verification, research integrity, permissions, privacy, ethics and journal compliance. To the extent permitted by law, the restricted content is provided as is, without promises of accuracy, clinical suitability, acceptance or any particular outcome. Violation terminates this personal grant to the violating user, without changing separate licenses. Where permitted by law, the Chinese text controls in the event of a discrepancy.
+
+--------------------
+下列 MIT 许可仅适用于沿用的历史 MIT 内容，不覆盖本版新增受限内容。
+The following MIT notice covers legacy MIT material only. It does not apply to the new restricted material.
+--------------------
+
 MIT License
 
 Copyright (c) 2026 nursing-research-skills contributors
