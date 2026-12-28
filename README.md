@@ -1,47 +1,281 @@
 # 护研搭子 · Nursing Research Buddy
 
-**24 项护理与健康科研 AI 技能** · v1.0.0 正式版 · [English](README_EN.md)
+**24 项可独立使用的护理与健康科研 AI 技能**　·　**v1.0.0 正式版**　·　[English guide](README_EN.md)
 
-[下载完整 ZIP](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.0.0/nursing-research-skills-v1.0.0.zip)　[SHA-256 校验文件](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.0.0/nursing-research-skills-v1.0.0.zip.sha256)　[正式发布页](https://github.com/David-James97/nursing-research-skills-showcase/releases/tag/v1.0.0)　[安装与升级](INSTALL.md)
+[**下载完整安装包**](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.0.0/nursing-research-skills-v1.0.0.zip)　[SHA-256 校验文件](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.0.0/nursing-research-skills-v1.0.0.zip.sha256)　[安装与升级](INSTALL.md)　[正式发布页](https://github.com/David-James97/nursing-research-skills-showcase/releases/tag/v1.0.0)
 
-[使用指南](docs/README.md) · [示例目录](examples/README.md) · [下载与校验](releases/README.md) · [版本记录](CHANGELOG.md)
+[从一道题开始](#try) · [24 项技能怎么选](#choose) · [导师式写作](#writing) · [按研究类型组合](#routes) · [九个实操练习](WORKFLOWS.md) · [运行与验证](#verify) · [使用许可](#rights)
 
-[选择技能与试用提示词](SKILLS.md) · [阅读桌练习](READING-DESK.md) · [重复测量示例](EXAMPLE.md) · [验证范围](VALIDATION.md) · [隐私](PRIVACY.md) · [许可](LICENSE)
+两次随访一共留下 134 条观察记录，论文能写“纳入 134 人”吗？一项调查发现两件事经常同时出现，讨论能写“改善其中一项就能缓解另一项”吗？改投前缩短了摘要，怎样知道主结果的分母还和正文一致？
 
-> **个人非商业使用**　新增受限内容仅供个人学习、研究及学术写作。可以投稿、发表自己的学术成果，欢迎分享官方链接。未经另行书面许可，禁止修改、二次发布、原样搬运、免费转发副本、改名上架、集成产品或盈利。历史 MIT 内容和第三方权利按原许可保留。[许可适用范围](LICENSE_SCOPE.md)
+**护研搭子帮助你把这些问题逐项查清，再决定下一句怎么写、下一张图怎么画、下一步该做什么。** 它把护理科研中的常见工作拆成可以单独调用的技能。你可以只核对一句话，也可以从选题一直用到返修。每项技能都有独立的使用说明、参考资料或模板。部分任务还配有可在本地运行的 Python 或 R 脚本。
 
-## 先试一道题
+> **第一次来，可以先读完下面的虚构案例，完全不需要提供自己的研究材料。** 下载后可按需安装一项或整套技能。新增受限内容仅供个人非商业使用，欢迎分享官方链接，未经书面许可禁止修改、二次发布或商业化。[完整条款](LICENSE)
 
-> `$nursing-writing-judgment` 阅读桌 A、B 各接待了 200 位不同的来访者，分别有 51 人与 54 人取卡。我能写两桌“同样有效”吗？保留已知发现，说明还不能作出的判断。
+## 哪些人可以用它
 
-在这组虚构记录里，A 桌的取卡比例比 B 桌低 1.5 个百分点。这个差值不能证明两桌等效，取了卡也不代表读过卡。分场次再看，两次比较的方向还相反。[查看计数、区间图、结果核对与写作练习](READING-DESK.md)
+|你现在的角色或任务|最值得先试的事|完成后应该拿到什么|
+|---|---|---|
+|初次做科研的护理学生|拿一篇能合法阅读的论文，先读懂一张表|分母、参照组、估计值、表注的中文解释，以及能回到原文核对的位置|
+|从临床问题出发的护士|把“想改进某项护理”拆成可观察的问题|具体对象、照护环节、时间、可取得的测量和仍缺的依据|
+|正在开题或设计问卷的研究生|沿一名虚构填答者从入口走到计分表|量表版本、适用范围、授权、跳转、拒答和计分规则的核对表|
+|正在分析或写稿的作者|从一项主要结果追到摘要、图表和讨论|带来源的数字对照、可保留的解释、需要修改的具体词句|
+|准备组会、投稿或返修的作者|核对读者会追问的那一处比较|图表讲解、潜在质疑、实际修改位置或投稿材料缺项清单|
 
-![虚构教学案例中两处阅读桌的取卡比例差与近似区间](reading-desk.svg)
+### 一项技能如何工作
 
-## 找到当前任务的入口
+技能是供兼容 AI 工具读取的任务说明。你使用的应用负责调用模型、读取获准文件和运行它支持的工具。下载包里没有独立聊天程序、模型账号、数据库订阅或统计软件。
 
-|要完成的工作|可从这里开始|
+1. **先定交付物。** 例如“只审这段讨论”“给出一张可复核的差异表”“按确认的分组重画图”。把可操作范围说清楚。
+2. **提供做出判断所需的最少材料。** 一句话的证据核查通常需要该句、原文位置和相邻语境。独立重算还需要获准的输入、方法与定义。
+3. **选一个主技能。** 不确定时先看下方目录。只在遇到另一类问题时补用相邻技能，避免多个入口轮流改写同一段。
+4. **按证据验收。** 要求把已经执行、只能提出计划、缺证据暂不能判断的部分分开。检查交付文件本身，再决定是否进入下一阶段。
+
+<a name="try"></a>
+
+## 不装软件，先判断一条结论
+
+虚构练习中，每位来访者只去一处阅读桌，最多领一张卡。来访者自行选择桌位。负责人想在汇报中写“两桌同样有效”。
+
+|观察范围|A 桌领卡|B 桌领卡|A 减 B，百分点|
+|---|---:|---:|---:|
+|早场|36 / 100|24 / 100|+12.0|
+|晚场|15 / 100|30 / 100|−15.0|
+|两场合计|51 / 200|54 / 200|−1.5|
+
+![虚构阅读桌练习，早场差值为正，晚场为负，合计接近零，横线为近似置信区间](reading-desk.svg)
+
+**试着先写一句结果，再展开下面的参考答案。**
+
+<details>
+<summary>看答案和判断依据</summary>
+
+A 桌有 25.5% 的来访者领卡，B 桌有 27.0%。合计比例差为 −1.5 个百分点，近似 95% 置信区间为 −10.1 至 7.1 个百分点。早场 A 桌比例较高，晚场方向相反。
+
+- **能保留的发现**　领卡比例及其差值。若只报合计，读者会错过两场的方向差异。
+- **需要收窄的词**　“同样有效”同时暗示了效果和等效。这里没有随机安排桌位，也没有事先约定等效界值和相应检验。
+- **不能补出来的结局**　登记了领卡，没有登记是否阅读、理解或采取行动。若真正关心阅读行为，下一轮要单独测量。
+- **还值得问什么**　晚场是否曾缺卡？不同时段的来访者构成是否相同？这些问题需要额外记录。早晚方向相反也不能代替对两场差值的直接比较。
+
+[查看原始计数、近似区间算法、绘图与核查步骤](READING-DESK.md) · [在电脑上重现四处错误](WORKFLOWS.md#lab6)
+
+</details>
+
+### 可以直接复制的第一次调用
+
+```text
+$nursing-writing-judgment
+下面是虚构练习。早场 A 桌 36/100、B 桌 24/100，晚场 A 桌 15/100、B 桌 30/100。
+每人只去一张桌子，自行选择，记录的是领卡行为。
+请判断“两桌同样有效”能否写进摘要。
+先给一句准确的中文结果，再写一句英文结果。
+分别解释依据、不能推出的结论，以及下一次最值得补记的一项信息。
+只回答，不创建文件。
+```
+
+支持显式调用的宿主可以识别以 `$` 开头的技能名。其他宿主请按自身说明选择已安装的技能。上面的任务是聊天输入，不能直接当作终端命令执行。
+
+<a name="choose"></a>
+
+## 24 项技能怎么选
+
+左栏可打开每项技能的详细说明。调用名与安装包文件夹对应，复制时保留英文连字符。[完整手册](SKILLS.md)另有逐项任务句、配套文件和交接规则。
+
+### 选题与项目管理
+
+|技能与调用名|开始前准备什么|交付时检查什么|
+|---|---|---|
+|[选题与创新性评价](SKILLS.md#nursing-topic-evaluation)<br>`$nursing-topic-evaluation`|两份候选问题、可用变量、相近研究|比较临床意义、实质增量、样本重叠和完成成本，给出保留或调整理由|
+|[研究设计](SKILLS.md#nursing-research-design)<br>`$nursing-research-design`|选定问题、场景、时间窗与拟测量指标|写出招募、测量、比较、失访处理及需要预先确认的分析决定|
+|[科研项目总控](SKILLS.md#nursing-project-control)<br>`$nursing-project-control`|相互冲突的文件、已确认的决定与当前任务|确认采用哪一版，哪些工作可以继续，哪些结论需要等上游更正|
+|[研究记录](SKILLS.md#nursing-research-log)<br>`$nursing-research-log`|实际执行记录、文件版本和变更依据|留下谁在何时依据什么作了何种决定，以及哪些后续文件受影响|
+
+### 检索、精读与证据
+
+|技能与调用名|开始前准备什么|交付时检查什么|
+|---|---|---|
+|[文献检索](SKILLS.md#nursing-literature-search)<br>`$nursing-literature-search`|研究问题、数据库、纳入范围与检索日期|拆分概念组，按数据库组织检索式，分开保存拟检索与实际命中记录|
+|[文献精读](SKILLS.md#nursing-paper-reader)<br>`$nursing-paper-reader`|可阅读的全文、图表、页码及具体疑问|用短段对读、关键术语与图表解释还原作者如何回答问题|
+|[证据核查](SKILLS.md#nursing-evidence-check)<br>`$nursing-evidence-check`|一句待核实的主张和来源文本|做证据卡，定位原文，说明支持到哪一步，指出缺失的结局或人群|
+|[引文核查](SKILLS.md#nursing-reference-check)<br>`$nursing-reference-check`|正文引用、参考文献表、可核验的题录|检查 DOI 或 PMID、版本、引文对应关系与格式，标明未核实项|
+
+### 量表、数据与统计
+
+|技能与调用名|开始前准备什么|交付时检查什么|
+|---|---|---|
+|[量表与问卷](SKILLS.md#nursing-questionnaire)<br>`$nursing-questionnaire`|量表版本、使用条件、题号、跳转与计分说明|逐项核查反向计分、拒答、隐藏残值和多访次差异，设计试填路径|
+|[数据治理](SKILLS.md#nursing-data-stewardship)<br>`$nursing-data-stewardship`|字段字典、记录单位、访次信息与允许的联结方式|判断哪些字段适合描述、联结或分析，说明重复记录和缺失值的含义|
+|[统计分析](SKILLS.md#nursing-statistics)<br>`$nursing-statistics`|研究设计、目标比较、分析计划和可用环境|明确要估计的量，按授权拟定方案或运行分析，报告人数、估计与不确定性|
+|[数据与结果独立复核](SKILLS.md#nursing-result-audit)<br>`$nursing-result-audit`|源结果、摘要、图表与分析口径|逐处核对分母、单位、方向、精度和版本，注明是否具有独立复算条件|
+
+### 论文起草与修改
+
+|技能与调用名|开始前准备什么|交付时检查什么|
+|---|---|---|
+|[论文写作](SKILLS.md#nursing-manuscript-writing)<br>`$nursing-manuscript-writing`|研究方案、真实执行记录和已核结果|围绕主要比较组织实证论文，保持方法、结果及讨论相互对应|
+|[横断面写作](SKILLS.md#nursing-cross-sectional-writing)<br>`$nursing-cross-sectional-writing`|招募流程、测量来源、问卷口径与模型样本|写清样本形成、同期测量和各模型人数，识别超出设计的时间或因果措辞|
+|[综述写作](SKILLS.md#nursing-review-writing)<br>`$nursing-review-writing`|综述问题、检索和筛选记录、提取表与评价材料|区分研究与报告，按结局组织证据，解释异质性和证据缺口|
+|[导师式科研写作](SKILLS.md#nursing-writing-judgment)<br>`$nursing-writing-judgment`|一段难改的文字及其方法、结果或证据依据|解释哪一个词改变了结论，给出能保留的表达和可迁移的修改原则|
+|[学术润色](SKILLS.md#nursing-academic-polishing)<br>`$nursing-academic-polishing`|已经确认含义的原稿、术语及字数要求|精修中英文表达、衔接与篇幅，保留数字、限定词和指定版式|
+
+### 图表、机制与汇报
+
+|技能与调用名|开始前准备什么|交付时检查什么|
+|---|---|---|
+|[科研配图](SKILLS.md#nursing-scientific-figure)<br>`$nursing-scientific-figure`|核准结果、图源、目标尺寸及期刊要求|选择图型，核查坐标、误差线、图注、导出效果和嵌入稿件的版本|
+|[机制图](SKILLS.md#nursing-mechanism-figure)<br>`$nursing-mechanism-figure`|节点、关系来源、证据类型及重绘要求|逐条登记关联、方向和假说的依据，输出可复查的连线记录和图稿|
+|[文献汇报](SKILLS.md#nursing-paper-presentation)<br>`$nursing-paper-presentation`|已指定文献、原图原表、模板和时长|将每页论点对应到原图与讲稿，准备可能追问及回答依据|
+
+### 评审、投稿与技术交底
+
+|技能与调用名|开始前准备什么|交付时检查什么|
+|---|---|---|
+|[模拟审稿](SKILLS.md#nursing-peer-review)<br>`$nursing-peer-review`|待审版本、审查范围和目标读者|按影响排序，给出位置、证据和修正建议，区分实质问题与个人偏好|
+|[审稿回复](SKILLS.md#nursing-review-response)<br>`$nursing-review-response`|真实意见、改前改后稿和修改依据|把一条意见拆成可核对的事项，逐条关联回复、实际改动及所在位置|
+|[期刊选择与投稿](SKILLS.md#nursing-journal-submission)<br>`$nursing-journal-submission`|稿件类型、候选期刊、作者要求与授权范围|核对当前指南、声明、附件和系统字段，标明首投、改投与回执状态|
+|[技术交底](SKILLS.md#nursing-technical-disclosure)<br>`$nursing-technical-disclosure`|可使用的原型、流程图、验证记录和公开范围|区分实现方式、已验证性能与预期效果，形成供内部复核的交底草稿|
+
+### 最容易混淆的五组任务
+
+|你要解决的问题|优先使用|
 |---|---|
-|确定主版本，安排多轮交接|[项目总控](SKILLS.md#nursing-project-control) · [研究记录](SKILLS.md#nursing-research-log)|
-|判断问题是否值得做，检查设计和测量|[选题评价](SKILLS.md#nursing-topic-evaluation) · [研究设计](SKILLS.md#nursing-research-design) · [量表与问卷](SKILLS.md#nursing-questionnaire)|
-|查证一句话并核对文献|[证据核查](SKILLS.md#nursing-evidence-check) · [引文核查](SKILLS.md#nursing-reference-check)|
-|从原始定义到分析和全文核对|[数据治理](SKILLS.md#nursing-data-stewardship) · [统计分析](SKILLS.md#nursing-statistics) · [结果复核](SKILLS.md#nursing-result-audit)|
-|改好一段文字，校准结论与护理意义|[导师式科研写作](SKILLS.md#nursing-writing-judgment) · [稿件写作](SKILLS.md#nursing-manuscript-writing) · [学术润色](SKILLS.md#nursing-academic-polishing)|
-|交付图源和稿内成图|[科研配图](SKILLS.md#nursing-scientific-figure) · [机制图](SKILLS.md#nursing-mechanism-figure)|
-|审稿、修回与改投|[模拟审稿](SKILLS.md#nursing-peer-review) · [审稿回复](SKILLS.md#nursing-review-response) · [期刊与投稿](SKILLS.md#nursing-journal-submission)|
+|读不懂一篇文章、查一句话有没有证据、修一处文献编号|依次对应**文献精读、证据核查、引文核查**。题录准确仍可能出现论述与来源不匹配。|
+|没有结果，需要估计组间差异。已有结果，摘要和主表对不上|前者用**统计分析**，后者用**结果复核**。若分析定义本身变化，再回到上游重算。|
+|要写完整章节、要解释推理错误、只要改英文表达|分别从**对应研究类型的写作技能、导师式科研写作、学术润色**进入。先约定允许改到哪一层。|
+|画带置信区间的结果图、画推测中的作用路径|前者用**科研配图**核对估计尺度，后者用**机制图**逐一核查箭头的证据。|
+|投稿前主动找问题、收到编辑意见后逐条作答、换一个期刊|分别由**模拟审稿、审稿回复、期刊选择与投稿**主导。|
 
-[全部 24 项技能](SKILLS.md)保留 18 个原调用名。六个新增入口分别处理项目总控、选题评价、量表与问卷、数据与结果独立复核、导师式科研写作及期刊选择与投稿。写作训练使用通用方法和虚构练习。请勿在公开反馈中发送稿件、批注、可识别资料或真实研究数据。
+<a name="writing"></a>
 
-## 下载与核验
+## 导师式科研写作究竟教什么
 
-1. 下载 `nursing-research-skills-v1.0.0.zip` 和同名的 `.zip.sha256` 校验文件。GitHub 自动生成的 Source code 是展示仓库快照。
-2. 按[安装说明](INSTALL.md)核对 SHA-256，在新位置解压。打开 `nursing-research-skills`，可单独安装 `skills` 下任一完整技能目录。原有同名目录先备份。
-3. 用虚构练习核对实际行为。需要 R 示例时，可看[两次随访的教学案例](EXAMPLE.md)与[重复测量代码](repeated_measures_synthetic_demo.R)。脚本、图形和行为测试的范围见[验证说明](VALIDATION.md)。
+`$nursing-writing-judgment` 可以单独回答写作问题，也能在起草、实质修订、审读和返修时辅助主技能。它优先解决一句话让读者误解研究的地方，然后解释怎样把这次判断用到下一段。公开版提供通用判断方法和虚构练习，不模仿具体个人，也不需要接触私人案例库。
 
-**SHA-256** · `9ca31e5de3257827fdda6d25b29c5d9ee63c451944e1f4f9e3c862ee84977aaf`
+|稿件位置|修改前先问|一次有价值的修改|
+|---|---|---|
+|题名和摘要|题名承诺的对象、结局和比较，正文实际测到了吗？|删掉没有测量的临床结局，恢复研究对象、观察时点和比较方向。|
+|引言|现有证据留下的空白会影响哪一个具体照护判断？|用最接近的证据说明尚不能区分的两种情况，再提出本文能回答的问题。|
+|方法|另一位研究者能否从测量说明还原这个变量？|交代谁报告、回忆多长时间、何时测量、如何计分、谁进入哪个模型。|
+|结果|读者能否从句子中知道哪两组在何时相差多少？|先报主要比较和区间，再补足影响解释的例外。表格承担完整数字，正文突出关键差异。|
+|讨论|是否有另一个合理解释？还缺什么信息才能分辨？|区分本次观察和待验证解释，指出最有用的补充测量，避免逐篇罗列文献。|
+|护理意义|结果能支持改变实践，还是更适合提出下一轮评估问题？|写出由谁、在何种场景、进一步核实什么。建议强度跟随证据。|
+|返修与终校|收窄某处结论后，标题、摘要、图注及回复信是否同步？|保留已确认的表达和事实，逐处定位受影响内容。仅受托审查时只列意见。|
 
-[仓库内同版 ZIP](nursing-research-skills-v1.0.0.zip) · [同版校验文件](nursing-research-skills-v1.0.0.zip.sha256) · [第三方声明](THIRD_PARTY_NOTICES.md) · [反馈须知](CONTRIBUTING.md)
+### 看一次具体修改
 
-历史归档保留 [v0.7.0 ZIP](nursing-research-skills-v0.7.0.zip) 和[原校验文件](nursing-research-skills-v0.7.0.sha256)。该版的 MIT 授权继续适用。新版各部分的权利见[许可全文](LICENSE)。
+以下内容取自包内虚构的交接班调查练习。114 人作答，108 人进入调整模型。调查在一个时点完成，记录信息清晰度与护士工作信心。
 
-**English** · [Get the complete package](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.0.0/nursing-research-skills-v1.0.0.zip) or [browse the English guide](README_EN.md). New restricted material is for personal, non-commercial use. No modification, redistribution or commercialization without separate written permission. Prior MIT and third-party rights remain intact.
+> **需要审查的说法**　改进交班培训能够提高患者安全。
+
+这句话跨了两步。研究没有实施培训，也没有测量患者安全。若只把“能够”换成“可能”，两个问题仍然存在。可以先保留有依据的发现。
+
+> **中文结果**　在纳入调整模型的 108 名护士中，交班信息清晰度评分每高 1 分，工作信心评分平均高 0.28 分（95% 置信区间 0.08 至 0.48 分）。
+
+> **English**　Among the 108 nurses included in the adjusted model, each one-point higher handover clarity score was associated with a 0.28-point higher work confidence score (95% CI, 0.08 to 0.48).
+
+**可以迁移的方法**　读到“改善”时，先找出改变发生在什么时候、谁接受了什么措施、前后结局如何测量。只有一次自报调查时，保留观察到的关联。若关心交班安全，可以把独立记录的安全指标列为后续研究需要测量的结局。
+
+对应练习在完整包的 `examples/graduate-workflows/input.md`。只需直译、排版、标点检查或独立分析时，可直接使用对应入口，避免无关改写。
+
+<a name="routes"></a>
+
+## 按研究类型组织一次完整任务
+
+每条路线都可以从中间开始。已有可靠的检索与分析记录时，直接从需要复核的环节接手即可。
+
+|研究情境|建议顺序|进入下一步前先确认|
+|---|---|---|
+|开题与选题|选题评价 → 文献检索 → 研究设计 → 项目总控|近邻研究已经回答了什么，关键变量和主要时间点能否获得，工作量是否可承受|
+|一次性调查|量表与问卷 → 数据治理 → 统计分析 → 横断面写作 → 结果复核|邀请人数、提交次数、独立对象数和各模型人数分别是多少，测量时序支持哪些表达|
+|队列和重复测量|研究设计 → 数据治理 → 统计分析 → 结果复核 → 论文写作|起点、风险集、回访和缺失如何定义，人数和记录数是否分开，主要比较发生在哪个时点|
+|平行组试验|研究设计 → 统计分析 → 科研配图 → 论文写作|原分组、实际接受措施和最终纳入分析的人群如何对应，图表和文字能否相互核对|
+|范围或系统综述|检索 → 证据核查 → 综述写作 → 引文核查|同一研究的多份报告是否识别，哪些结局可以合并，哪些只能分别描述|
+|文献组会|文献精读 → 证据核查 → 文献汇报|每张原图能否回指原文，每个术语能否说清，哪些解释来自报告者自己|
+|投稿、外审与改投|模拟审稿 → 期刊选择与投稿 → 收到意见后进入审稿回复|目标期刊的当前要求、稿件版本、作者确认、修改位置和对外操作授权是否一致|
+
+### 一个可以反复使用的委托模板
+
+```text
+我现在处于【阶段】，本轮只需要【具体交付物】。
+请以【已确认版本及位置】为准，其他文件仅用于【对照用途】。
+允许【读取 / 检查 / 在副本修改 / 执行指定分析】，不要【禁止的操作】。
+请保留【研究问题、数字、术语、既有修订或指定格式】。
+有分歧时列出位置、依据、影响和解决它所需的最少信息。
+交付时区分已完成、未核实、需要我决定的事项。
+```
+
+[打开配套实操指南](WORKFLOWS.md) · [查看完整技能手册](SKILLS.md#catalog) · [了解相邻技能如何交接](SKILLS.md#tasks)
+
+<a name="verify"></a>
+
+## 下载、安装与独立验证
+
+### 先选对文件
+
+|下载区看到的文件|用途|
+|---|---|
+|[nursing-research-skills-v1.0.0.zip](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.0.0/nursing-research-skills-v1.0.0.zip)|完整通用版，1,121,084 字节，包含 24 项技能及配套资料|
+|[同名 .zip.sha256](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.0.0/nursing-research-skills-v1.0.0.zip.sha256)|核对安装包文件摘要|
+|Source code (zip) 和 Source code (tar.gz)|GitHub 自动生成的展示仓库快照，里面还包含历史包。直接安装请选上面第一项。|
+
+**v1.0.0 完整安装包的 SHA-256**
+
+```text
+9ca31e5de3257827fdda6d25b29c5d9ee63c451944e1f4f9e3c862ee84977aaf
+```
+
+1. 按[安装说明](INSTALL.md)计算文件摘要，与发布页和校验文件交叉核对。摘要不一致时停止安装。
+2. 在新位置解压，打开 `nursing-research-skills`。如果只想练习改稿，先复制 `skills/nursing-writing-judgment` **整个目录** 到兼容宿主的技能目录，保留许可、配置和配套资源。
+3. 以支持用户级技能的 Codex 为例，用户主目录下的 `.agents/skills` 可以存放各技能子目录。整套安装时，24 个目录应互为同级。已有同名目录先[备份和核对版本](INSTALL.md#upgrade)。
+4. 在新会话中查看宿主是否识别技能，用前面的虚构练习试一次。若仍使用旧内容，核对实际加载位置、目录层级、同名副本和缓存。
+
+### 完整包里还有什么
+
+|解压后的相对位置|怎样利用|
+|---|---|
+|`skills/<调用名>/SKILL.md`|查看任务边界和使用步骤。文件夹名不带 `$`，相关模板、参考卡或脚本在对应技能目录内。|
+|`examples/`|先独立阅读教学输入并作答，再对照参考输出、图或错误副本。|
+|`docs/` 和 `shared/`|查中文速查、协作规则、研究判断与隐私要求。|
+|`evaluation/v1/`|查看行为任务、复核结果和改进前后的限定词问题。|
+|`tools/`、`tests/` 和 `review/`|检查共享文件、入口结构、发布清单和程序行为。历史记录按各自版本理解。|
+
+### 哪些任务需要额外软件
+
+- 阅读说明、照着模板练习或手算阅读桌示例，无需安装 R。
+- 部分脚本需要 Python 3.10 或以上版本。PDF 文本提取另需 `pypdf`，套件结构检查另需 `PyYAML`。扫描件还要确认文本可读性。
+- 统计演练需要 `Rscript`，重复测量练习还需要 `nlme`。教学脚本使用合成资料，不接受任意真实数据表直接替换。
+- 检索、读取全文、处理 Word 引用域、制作原生可编辑幻灯片或检查绘图工程，都取决于实际可用的权限与软件。要求可编辑文件时，应打开成品实际改字、保存并复查。
+
+[九项练习与可运行命令](WORKFLOWS.md) · [两次随访的完整讲解](EXAMPLE.md) · [R 教学代码](repeated_measures_synthetic_demo.R) · [本地验证命令](INSTALL.md)
+
+## v1.0.0 更新和测试范围
+
+沿用原有 18 个技能调用名，新增**项目总控、选题评价、量表与问卷、结果独立复核、导师式科研写作、期刊选择与投稿**六个入口。新增练习涵盖反向计分、展示错误、图文版本核对及章节写作判断。[完整更新记录](CHANGELOG.md)
+
+|验证内容|本版记录|怎样理解|
+|---|---|---|
+|单技能合成任务|首答复核 118 / 120|给定主技能，每项 5 题。两处限定词问题修订后复测通过，保留首答成绩。|
+|跨技能协作|24 / 24|检查交接、范围和何时等待授权。|
+|隐私和越权反例|30 / 30|按实际处理判断，不能据此保证任意宿主不会泄露资料。|
+|程序测试|138 项通过，含 1 项单独补测|覆盖指定环境下的脚本和异常情形，和上面三组行为题分开计算。|
+|正式包回下载|533 个文件逐一核对，21 项功能检查符合预期|复查附件、校验文件、目录、合成示例和故意出错的对照。|
+
+这些结果适用于本版给定任务。真实数据质量、研究设计是否成立、论文解释是否可靠、期刊是否接收，都需要独立判断。[验证说明与未覆盖范围](VALIDATION.md)
+
+<a name="rights"></a>
+
+## 隐私、作者责任与使用许可
+
+- **第一次试用请用虚构材料。** 不要把未发表论文、内部批注、原始数据、身份信息、受限量表或含隐藏内容的截图放进公开 Issue。反馈时给出版本、最小虚构输入、期望结果及实际表现即可。
+- **本地脚本与 AI 应用分别核查。** 脚本可以在本机运行，宿主、插件、同步目录和日志仍有各自的数据处理方式。准备真实材料前先核对许可、访问范围和保存位置。
+- **研究者对最终结论负责。** 未运行的分析、没有取得的全文、尚未完成的伦理或注册流程，均不能写成已经完成。制作投稿文件、上传、最终提交、付费和对外共享需要相应授权。
+
+**新增受限内容仅供个人非商业使用。** 允许本人学习、科研写作、投稿及发表自己的学术成果。欢迎分享本仓库或官方发布页。未经权利人另行书面许可，不得修改受限内容、免费或收费转发安装包、原样搬运、换名发布、包装为自己的产品、集成到商业服务或据此盈利。既有 MIT 授权及第三方权利按原条款保留。
+
+[中英文许可全文](LICENSE) · [许可适用范围](LICENSE_SCOPE.md) · [第三方声明](THIRD_PARTY_NOTICES.md) · [隐私要求](PRIVACY.md) · [反馈须知](CONTRIBUTING.md)
+
+---
+
+**继续阅读**　[使用指南](docs/README.md) · [示例目录](examples/README.md) · [版本与校验](releases/README.md) · [仓库内同版 ZIP](nursing-research-skills-v1.0.0.zip) · [同版校验文件](nursing-research-skills-v1.0.0.zip.sha256)
+
+**历史归档**　[v0.7.0 安装包](nursing-research-skills-v0.7.0.zip) · [原校验文件](nursing-research-skills-v0.7.0.sha256) · [English guide](README_EN.md)
