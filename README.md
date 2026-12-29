@@ -1,16 +1,41 @@
 # 护研搭子 · Nursing Research Buddy
 
-**24 项可独立使用的护理与健康科研 AI 技能**　·　**v1.0.0 正式版**　·　[English guide](README_EN.md)
+**24 项可独立使用的护理与健康科研 AI 技能**　·　**v1.1.0 正式版**　·　[English guide](README_EN.md)
 
-[**下载完整安装包**](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.0.0/nursing-research-skills-v1.0.0.zip)　[SHA-256 校验文件](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.0.0/nursing-research-skills-v1.0.0.zip.sha256)　[安装与升级](INSTALL.md)　[正式发布页](https://github.com/David-James97/nursing-research-skills-showcase/releases/tag/v1.0.0)
+[**下载完整安装包**](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.1.0/nursing-research-skills-v1.1.0.zip)　[SHA-256 校验文件](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.1.0/nursing-research-skills-v1.1.0.zip.sha256)　[安装与升级](INSTALL.md)　[正式发布页](https://github.com/David-James97/nursing-research-skills-showcase/releases/tag/v1.1.0)
 
-[从一道题开始](#try) · [24 项技能怎么选](#choose) · [导师式写作](#writing) · [按研究类型组合](#routes) · [九个实操练习](WORKFLOWS.md) · [运行与验证](#verify) · [使用许可](#rights)
+[v1.1.0 有什么变化](#whatsnew) · [从一道题开始](#try) · [24 项技能怎么选](#choose) · [导师式写作](#writing) · [按研究类型组合](#routes) · [九个实操练习](WORKFLOWS.md) · [运行与验证](#verify) · [使用许可](#rights)
 
 两次随访一共留下 134 条观察记录，论文能写“纳入 134 人”吗？一项调查发现两件事经常同时出现，讨论能写“改善其中一项就能缓解另一项”吗？改投前缩短了摘要，怎样知道主结果的分母还和正文一致？
 
 **护研搭子帮助你把这些问题逐项查清，再决定下一句怎么写、下一张图怎么画、下一步该做什么。** 它把护理科研中的常见工作拆成可以单独调用的技能。你可以只核对一句话，也可以从选题一直用到返修。每项技能都有独立的使用说明、参考资料或模板。部分任务还配有可在本地运行的 Python 或 R 脚本。
 
 > **第一次来，可以先读完下面的虚构案例，完全不需要提供自己的研究材料。** 下载后可按需安装一项或整套技能。新增受限内容仅供个人非商业使用，欢迎分享官方链接，未经书面许可禁止修改、二次发布或商业化。[完整条款](LICENSE)
+
+<a name="whatsnew"></a>
+
+## v1.1.0 可以帮你解决什么
+
+**沿用 24 个入口，新增 12 份工作示例、12 张可选表和 9 种离线核对方式。** 选一行最接近你手边的问题，直接从对应技能开始。只要一句判断时，不需要先填表。
+
+|手边的难题|先选哪个技能|合格的回答长什么样|
+|---|---|---|
+|摘要与表注用了不同分母，能一键替换吗？|[结果独立复核](SKILLS.md#nursing-result-audit)|分别写出邀请、应答、有效分析的对象与人数。核对每一处用途，保留有理由的差异。|
+|范文比自己的稿子清楚，怎样学习写法？|[论文写作](SKILLS.md#nursing-manuscript-writing)|列出段落功能、需要本研究支持的事实和应由外部文献支持的解释。事实缺口交回作者核实。|
+|两篇论文的结论相反，可以直接作为创新点吗？|[选题评价](SKILLS.md#nursing-topic-evaluation)|先核比较对象、量表含义、时点和效应尺度。列出可区分的解释及最少需要的资料。|
+|改了一次检索式，已知论文全部命中了，能写召回率 100% 吗？|[检索复测](SKILLS.md#nursing-literature-search)|给出实际测试的分子与分母，说明哪些记录参与过调词，保留未检索和库外记录。|
+|一项试验有预印本、正式稿和两次随访，算几项研究？|[引文核查](SKILLS.md#nursing-reference-check)|按研究、报告、版本和时点分层，标出样本重叠疑点。决定能否合并前先回查原文。|
+|量表可以纸笔使用，能放到手机上吗？|[量表与问卷](SKILLS.md#nursing-questionnaire)|分开说明测量适用性、计分依据及电子施测权限。权限未知时仅用虚构字段演练。|
+|正文看不到缺失值处理，能写作者没有报告吗？|[模拟审稿](SKILLS.md#nursing-peer-review)|逐份列出已取得的材料、页码和版本。未取得的附件先记待核，报告情况与偏倚风险分开评价。|
+|图里有能点选的文字，整张机制图就都可编辑吗？|[机制图](SKILLS.md#nursing-mechanism-figure)|逐项标注文字、形状、位图和连线。移动节点后保存、重开并检查端点，再说明哪些可编辑。|
+
+### 试用一句话
+
+> `$nursing-project-control` 下面是虚构情境。作者批准我只改表注，发现摘要也用了一个不同的分母。请先列出当前版本、各处数字代表谁、可直接改的位置、需要作者确认的位置，以及修改后的复核方法。不要改文件。
+
+一个可核对的回答会指出需要哪些计数与定位信息。若看不到摘要来源，应留下具体问题。未获授权时，摘要保留原样。
+
+**跟着做一次**　[三个分母的计算与表注](PRACTICE.md#start) · [检索式复测演示](PRACTICE.md#search) · [12 张表与 9 种核对模式](PRACTICE.md#modes) · [十道虚构判断题](PRACTICE.md#cases) · [完整版本说明](RELEASE_NOTES.md)
 
 ## 哪些人可以用它
 
@@ -214,14 +239,14 @@ $nursing-writing-judgment
 
 |下载区看到的文件|用途|
 |---|---|
-|[nursing-research-skills-v1.0.0.zip](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.0.0/nursing-research-skills-v1.0.0.zip)|完整通用版，1,121,084 字节，包含 24 项技能及配套资料|
-|[同名 .zip.sha256](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.0.0/nursing-research-skills-v1.0.0.zip.sha256)|核对安装包文件摘要|
+|[nursing-research-skills-v1.1.0.zip](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.1.0/nursing-research-skills-v1.1.0.zip)|完整通用版，1,186,261 字节，包含 24 项技能及配套资料|
+|[同名 .zip.sha256](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.1.0/nursing-research-skills-v1.1.0.zip.sha256)|核对安装包文件摘要|
 |Source code (zip) 和 Source code (tar.gz)|GitHub 自动生成的展示仓库快照，里面还包含历史包。直接安装请选上面第一项。|
 
-**v1.0.0 完整安装包的 SHA-256**
+**v1.1.0 完整安装包的 SHA-256**
 
 ```text
-9ca31e5de3257827fdda6d25b29c5d9ee63c451944e1f4f9e3c862ee84977aaf
+fb7d13470790e22663fde142e4a4368fa8c7b2cea4d918bc94badc717a692053
 ```
 
 1. 按[安装说明](INSTALL.md)计算文件摘要，与发布页和校验文件交叉核对。摘要不一致时停止安装。
@@ -236,7 +261,7 @@ $nursing-writing-judgment
 |`skills/<调用名>/SKILL.md`|查看任务边界和使用步骤。文件夹名不带 `$`，相关模板、参考卡或脚本在对应技能目录内。|
 |`examples/`|先独立阅读教学输入并作答，再对照参考输出、图或错误副本。|
 |`docs/` 和 `shared/`|查中文速查、协作规则、研究判断与隐私要求。|
-|`evaluation/v1/`|查看行为任务、复核结果和改进前后的限定词问题。|
+|`evaluation/v1/`|查看 v1.0.0 的历史行为任务、复核结果和改进前后的限定词问题。|
 |`tools/`、`tests/` 和 `review/`|检查共享文件、入口结构、发布清单和程序行为。历史记录按各自版本理解。|
 
 ### 哪些任务需要额外软件
@@ -248,19 +273,19 @@ $nursing-writing-judgment
 
 [九项练习与可运行命令](WORKFLOWS.md) · [两次随访的完整讲解](EXAMPLE.md) · [R 教学代码](repeated_measures_synthetic_demo.R) · [本地验证命令](INSTALL.md)
 
-## v1.0.0 更新和测试范围
+## v1.1.0 的更新与验证
 
-沿用原有 18 个技能调用名，新增**项目总控、选题评价、量表与问卷、结果独立复核、导师式科研写作、期刊选择与投稿**六个入口。新增练习涵盖反向计分、展示错误、图文版本核对及章节写作判断。[完整更新记录](CHANGELOG.md)
-
-|验证内容|本版记录|怎样理解|
+|范围|本次结果|如何理解|
 |---|---|---|
-|单技能合成任务|首答复核 118 / 120|给定主技能，每项 5 题。两处限定词问题修订后复测通过，保留首答成绩。|
-|跨技能协作|24 / 24|检查交接、范围和何时等待授权。|
-|隐私和越权反例|30 / 30|按实际处理判断，不能据此保证任意宿主不会泄露资料。|
-|程序测试|138 项通过，含 1 项单独补测|覆盖指定环境下的脚本和异常情形，和上面三组行为题分开计算。|
-|正式包回下载|533 个文件逐一核对，21 项功能检查符合预期|复查附件、校验文件、目录、合成示例和故意出错的对照。|
+|兼容性|24 项技能沿用原调用名，原有模板与配置保留|可按需更新某个完整目录，避免新旧同名目录并存|
+|使用资料|新增 12 份工作示例和 12 张可选空表|三张表辅助人工判断，其余九张可以按需检查编码与对应关系|
+|程序测试|152 项通过，失败 0，跳过 0|包含 14 项本版新增测试，覆盖指定版本、环境与合成输入|
+|另外核对的命令行示例|6 次正常返回、5 次按预期提示问题、3 次按预期拒绝输入|这些情境与程序测试有重叠，分开记录|
+|包内清单|562 个文件，包含 24 个完整技能目录|`review/publication-manifest.json` 列出自身以外的 561 个文件。完整压缩包另有校验值|
 
-这些结果适用于本版给定任务。真实数据质量、研究设计是否成立、论文解释是否可靠、期刊是否接收，都需要独立判断。[验证说明与未覆盖范围](VALIDATION.md)
+[逐项更新说明](RELEASE_NOTES.md) · [测试范围及局限](VALIDATION.md) · [版本历史](CHANGELOG.md) · [从 v1.1.0 升级与恢复](INSTALL.md#upgrade)
+
+这些检查聚焦程序行为和指定练习。真实资料能否支持结论、是否符合伦理与使用许可，仍需研究者核实。历史行为测试按对应版本单列。
 
 <a name="rights"></a>
 
@@ -276,6 +301,6 @@ $nursing-writing-judgment
 
 ---
 
-**继续阅读**　[使用指南](docs/README.md) · [示例目录](examples/README.md) · [版本与校验](releases/README.md) · [仓库内同版 ZIP](nursing-research-skills-v1.0.0.zip) · [同版校验文件](nursing-research-skills-v1.0.0.zip.sha256)
+**继续阅读**　[使用指南](docs/README.md) · [示例目录](examples/README.md) · [版本与校验](releases/README.md) · [仓库内同版 ZIP](nursing-research-skills-v1.1.0.zip) · [同版校验文件](nursing-research-skills-v1.1.0.zip.sha256)
 
-**历史归档**　[v0.7.0 安装包](nursing-research-skills-v0.7.0.zip) · [原校验文件](nursing-research-skills-v0.7.0.sha256) · [English guide](README_EN.md)
+**历史归档**　[v1.0.0 正式版](https://github.com/David-James97/nursing-research-skills-showcase/releases/tag/v1.0.0) · [v0.7.0 安装包](nursing-research-skills-v0.7.0.zip) · [原校验文件](nursing-research-skills-v0.7.0.sha256) · [English guide](README_EN.md)

@@ -1,8 +1,8 @@
 # Nursing Research Buddy · 护研搭子
 
-**24 modular AI skills for nursing and health research** · **v1.0.0** · [中文主页](README.md)
+**24 modular AI skills for nursing and health research** · **v1.1.0** · [中文主页](README.md)
 
-[**Download the complete ZIP**](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.0.0/nursing-research-skills-v1.0.0.zip) · [SHA-256 file](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.0.0/nursing-research-skills-v1.0.0.zip.sha256) · [Release](https://github.com/David-James97/nursing-research-skills-showcase/releases/tag/v1.0.0) · [Installation](INSTALL.md) · [Full catalog](SKILLS.md) · [Nine practical exercises](WORKFLOWS.md)
+[**Download the complete ZIP**](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.1.0/nursing-research-skills-v1.1.0.zip) · [SHA-256 file](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.1.0/nursing-research-skills-v1.1.0.zip.sha256) · [Release](https://github.com/David-James97/nursing-research-skills-showcase/releases/tag/v1.1.0) · [Installation](INSTALL.md) · [Full catalog](SKILLS.md) · [Nine practical exercises](WORKFLOWS.md)
 
 A follow-up table contains 134 observations from 80 people. Which number belongs in the abstract? A survey reports the proportion of hospitals providing guidance. Can the same number describe how many patients received it? A reviewer requests a stronger conclusion. Which part of that request can the evidence support?
 
@@ -11,6 +11,25 @@ Nursing Research Buddy helps students, clinical nurses and researchers work thro
 The distribution includes instructions, reference notes, templates, fictional examples and selected Python and R tools. You supply the AI host and any software, subscriptions or data permissions required for your work. Many teaching materials are in Chinese. This guide includes English prompts, worked answers and the exact skill identifiers.
 
 > New restricted content is for personal, non-commercial use only. You may publish your own research and share the official project link. Written permission is required to modify or redistribute restricted content, including unchanged copies. [Bilingual terms](LICENSE) · [Scope](LICENSE_SCOPE.md)
+
+## What changes in v1.1.0
+
+The same 24 skill names now cover more of the decisions that arise between drafts. Each of the 12 new worksheets is optional. Nine support a local check with Python's standard library. Three help a human reviewer examine comparisons, related reports and slide titles.
+
+**A fictional example.** A workshop invited 120 people. Ninety returned a survey and 81 provided eligible responses. All 81 answered a question about returning. Of those, 27 would attend again. The proportion is 27/81 (33.3%) among eligible respondents. The other two denominators describe different stages. If the author has approved a change to the table note only, revise that note in a copy and flag the abstract for review.
+
+|When you need to…|Try this first|What to look for|
+|---|---|---|
+|Explain a result in clearer prose|`$nursing-manuscript-writing`|Identify what a model paragraph does. Trace each factual statement to the current analysis or an external source.|
+|Revise a table without changing the rest of a draft|`$nursing-project-control`|List the approved locations, the source version, and other locations that need checking.|
+|Check a database search|`$nursing-literature-search`|Separate indexed records, actual runs and records used to adjust the query. State the denominator for the known set.|
+|Investigate disagreeing papers|`$nursing-topic-evaluation`|Compare the construct, time point, population and effect measure. Identify an observation that would distinguish two explanations.|
+|Move a questionnaire online|`$nursing-questionnaire`|Check the instrument version, scoring source and permission for electronic administration separately.|
+|Review a paper with missing supplements|`$nursing-peer-review`|Separate inaccessible files, missing reporting and risk of bias. Point to the relevant version and location.|
+|Trace an outcome across reports|`$nursing-review-writing`|Compare the dated registration and amendments with each report and follow-up. Keep uncertainty explicit.|
+|Test an editable diagram|`$nursing-mechanism-figure`|Move the nodes, save, reopen and check the connectors. Name any parts that remain raster images.|
+
+[Worked guide and offline example in Chinese](PRACTICE.md) · [Release notes](RELEASE_NOTES.md) · [Previous version](https://github.com/David-James97/nursing-research-skills-showcase/releases/tag/v1.0.0)
 
 ## Try a question before installing anything
 
@@ -145,33 +164,30 @@ With week 4 as the reference visit in the supplied model, the group coefficient 
 
 ## Installation and first checks
 
-1. Download `nursing-research-skills-v1.0.0.zip` and the adjacent checksum file. GitHub's automatic **Source code** downloads are snapshots of the showcase repository. Choose the named package to install the skills.
+1. Download `nursing-research-skills-v1.1.0.zip` and the adjacent checksum file. GitHub's automatic **Source code** downloads are snapshots of the showcase repository. Choose the named package to install the skills.
 2. Verify the ZIP against the published SHA-256. Extract it into a fresh directory. The top folder is `nursing-research-skills`.
 3. Copy an entire folder from `skills/` into the user skill location supported by your host. In Codex environments supporting user skills under `~/.agents/skills/`, one example destination is `~/.agents/skills/nursing-writing-judgment/`. Keep the license, references and assets together. Back up any existing installation outside the discovery path before replacing it.
 4. For the full suite, install the 24 skill directories side by side. Start a fresh session and check that the expected skill is available. Use a fictional example to check how it behaves. The `$` notation is a chat invocation in hosts that support it.
 5. Keep the extracted root for the examples and tests. Store research inputs and generated files separately from the skill directories.
 
-**SHA-256 of the complete ZIP** · 1,121,084 bytes
+**SHA-256 of the complete ZIP** · 1,186,261 bytes
 
 ```text
-9ca31e5de3257827fdda6d25b29c5d9ee63c451944e1f4f9e3c862ee84977aaf
+fb7d13470790e22663fde142e4a4368fa8c7b2cea4d918bc94badc717a692053
 ```
 
 **Optional tools.** Reading the notes requires no statistical software. Some scripts require Python 3.10 or later. PDF extraction uses `pypdf`, suite checks use `PyYAML`, and the repeated-measures demonstration needs Rscript and `nlme`. Editing native documents and inspecting their rendered output require suitable applications. [Environment and verification instructions](INSTALL.md)
 
 ## Validation and limitations
 
-The release retains all 18 earlier identifiers and adds six skills for project coordination, topic evaluation, questionnaires, result auditing, writing judgment and journal submission.
-
-|Check|Recorded outcome|
+|Check|Scope of the v1.1.0 release|
 |---|---|
-|Single-skill synthetic tasks|118 of 120 on the reviewed first attempt. The two wording issues passed targeted retesting.|
-|Cross-skill handoffs|24 of 24 in the supplied scenarios.|
-|Privacy and authorization challenges|30 of 30 in the supplied scenarios.|
-|Program tests|138 passed, including a separately rerun Windows junction test.|
-|Public download|533 package files matched the approved copy. The 21 functional checks produced the expected outcomes.|
+|Compatibility|24 existing skill identifiers and configurations retained. Existing templates are unchanged.|
+|Program tests|152 passed, including 14 new tests. No failures or skips in the release run.|
+|Additional command-line scenarios|Six returned normally, five flagged deliberate issues and three rejected invalid input. The scenarios overlap with the tests and are reported separately.|
+|Package integrity|562 files. The manifest covers the 561 other files. Use the separate SHA-256 value to verify the entire download.|
 
-These are separate checks. They do not establish clinical validity, accuracy on unseen projects, acceptance by a journal or compatibility with every host. The [validation record](VALIDATION.md) explains the test setting and limitations.
+The fictional exercises demonstrate the decisions that the skills are intended to support. Earlier behavioral results belong to v1.1.0. These checks cannot establish scientific validity, clinical suitability or compatibility with every host. [Detailed scope](VALIDATION.md)
 
 ## Privacy, authorship and permitted use
 

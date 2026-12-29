@@ -2,12 +2,12 @@
 
 ## 1　选对包并核对摘要
 
-从[官方记录](https://github.com/David-James97/nursing-research-skills-showcase/releases/tag/v1.0.0)确认版本。请选用带版本号的完整 ZIP 和同名 .zip.sha256 校验文件。完整压缩包的首层目录为 nursing-research-skills，里面应能找到 VERSION.json（包内 `VERSION.json`）、[LICENSE](LICENSE)、skills 和 review。安装包的摘要另放在旁边的 .sha256 文件中。用独立可信来源交叉核对摘要，两个文件来自同一处只能帮助检查一致性。
+从[官方记录](https://github.com/David-James97/nursing-research-skills-showcase/releases/tag/v1.1.0)确认版本。请选用带版本号的完整 ZIP 和同名 .zip.sha256 校验文件。完整压缩包的首层目录为 nursing-research-skills，里面应能找到 VERSION.json（包内 `VERSION.json`）、[LICENSE](LICENSE)、skills 和 review。安装包的摘要另放在旁边的 .sha256 文件中。用独立可信来源交叉核对摘要，两个文件来自同一处只能帮助检查一致性。
 
 Windows 在安装包所在文件夹使用 PowerShell。用实际文件名替换示例值。
 
 ```powershell
-$archive = Get-Item -LiteralPath '.\nursing-research-skills-v1.0.0.zip'
+$archive = Get-Item -LiteralPath '.\nursing-research-skills-v1.1.0.zip'
 $expected = ((Get-Content -LiteralPath ($archive.FullName + '.sha256') -Raw).Trim() -split '\s+')[0]
 $observed = (Get-FileHash -LiteralPath $archive.FullName -Algorithm SHA256).Hash
 if ($expected -notmatch '^[a-fA-F0-9]{64}$' -or $observed -ne $expected) { throw '校验失败，暂不安装' }
@@ -65,9 +65,11 @@ python -B -m unittest discover -s tests -v
 
 # 升级与恢复
 
+从 v1.0.0 升级到 v1.1.0 时，沿用全部 24 个入口和旧表头。请保留个人配置与独立资料。新增的 12 张空表不要求迁移已有数据。可以先用[一条离线命令](PRACTICE.md#search)试运行新脚本。
+
 1. **锁定当前版本。** 以当前安装目录的真实文件为准。记录完整调用名、版本、同名副本以及任意本地改动。不能只看曾下载的压缩包。
 2. **备份在发现目录外。** 为本次升级建独立本地目录，复制拟替换的完整技能，核对相对路径、文件数和 SHA-256。保护个人学习资料和自定义配置。存在未确认差异时保留旧件，先查清归属。
-3. **核对正式包。** 检查压缩包摘要、解压清单、许可与目标目录。原有 18 个调用名保留。新增六个入口见[技能清单](SKILLS.md)，没有同名冲突再安装。独立安装需保留整个技能目录。
+3. **核对正式包。** 检查压缩包摘要、解压清单、许可与目标目录。原有 24 个调用名保留。分工见[技能清单](SKILLS.md)，没有同名冲突再安装。独立安装需保留整个技能目录。
 4. **分目录替换。** 退出正在写入相关文件的任务。先在独立位置备好新文件并核对，再将原目录完整保存在发现目录外，最后放入新目录。遇到链接、权限异常、文件在核验后被改动等情况先停止。不要在旧文件夹中反复覆盖。
 5. **验证行为。** 逐项对照新来源与实际安装目录，核对说明、配置、引用、模板、许可和脚本。新会话用合成题测试，分别确认名称、主任务与安全边界。根目录中的示例留在解压包内即可。
 6. **需要恢复时。** 保留升级后产生的新内容。仅将本次替换或新增的目录暂存到发现范围外，再逐项恢复原备份并核对最初摘要。其他技能、研究项目、全局设置不在恢复范围内。发现后续编辑时先单独备份与确认。

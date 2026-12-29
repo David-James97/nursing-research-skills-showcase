@@ -2,6 +2,8 @@
 
 [项目主页](README.md) · [下载安装](INSTALL.md) · [完整技能手册](SKILLS.md) · [English guide](README_EN.md)
 
+新增的[三个分母、检索复测与十个判断题](PRACTICE.md)可单独练习。需要运行示例时选用 v1.1.0 完整包。
+
 这里有九个可分开练习的任务。**先做一道与你手头工作最接近的题。** 所有场景、数值和段落都来自公开版虚构教学资料或基于这些资料编写的练习，不能用作真实研究证据。
 
 |你想解决什么问题|先做哪道练习|验收重点|
@@ -20,7 +22,7 @@
 
 - **只读练习**　本文给出了关键输入和验收依据，可以直接判断后再对照。练习 03、04、08、09 尤其适合先用纸笔完成。
 - **在 AI 应用里练习**　按[安装说明](INSTALL.md)准备需要的技能。将带 `$` 的任务句交给支持显式调用的宿主。每次只提供题目指定的教学输入，先不读参考答案。
-- **在电脑上复现**　选择[正式版完整 ZIP](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.0.0/nursing-research-skills-v1.0.0.zip)，校验后解压到一个新的普通工作目录，避免放进 Git 工作树。以下路径从解压出的 `nursing-research-skills` 开始。请先确认这里有 `examples` 和 `skills` 两个目录。
+- **在电脑上复现**　选择[正式版完整 ZIP](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.1.0/nursing-research-skills-v1.1.0.zip)，校验后解压到一个新的普通工作目录，避免放进 Git 工作树。以下路径从解压出的 `nursing-research-skills` 开始。请先确认这里有 `examples` 和 `skills` 两个目录。
 - Python 示例使用合适的 Python 3 环境，Windows 可按实际安装情况将命令开头的 `python` 改为 `py -3`。练习 05 另需 Rscript 和 `nlme`。脚本输出请使用新位置，第二次运行时可再解压一份，或同步更换输出名及后续读取路径。
 - **怎样验收**　先看输出文件是否产生、再查内容是否一致、最后判断解释是否合理。没有运行环境时可以完成纸笔判断，将程序复现标记为待做即可。
 

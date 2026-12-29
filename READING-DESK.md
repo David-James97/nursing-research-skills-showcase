@@ -1,6 +1,6 @@
 # 从一个问题到投稿前复核
 
-[主页](README.md) · [完整通用版](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.0.0/nursing-research-skills-v1.0.0.zip) · [安装说明](INSTALL.md) · [技能清单](SKILLS.md)
+[主页](README.md) · [完整通用版](https://github.com/David-James97/nursing-research-skills-showcase/releases/download/v1.1.0/nursing-research-skills-v1.1.0.zip) · [安装说明](INSTALL.md) · [技能清单](SKILLS.md)
 
 以下命令在完整包解压后的项目根目录运行。
 
